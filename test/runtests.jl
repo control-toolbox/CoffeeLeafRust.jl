@@ -1,9 +1,9 @@
 using Test
 using Aqua
-using CTAppTemplate
+using CoffeeLeafRust
 
 #
-@testset verbose = true showtiming = true "CTAppTemplate tests" begin
+@testset verbose = true showtiming = true "CoffeeLeafRust tests" begin
     for name in (:aqua, :default)
         @testset "$(name)" begin
             test_name = Symbol(:test_, name)

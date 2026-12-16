@@ -1,6 +1,6 @@
-name = "CTAppTemplate"
-uuid = "eb604665-d64b-4d02-aa6d-8b42324a08dc"
-authors = ["Olivier Cots <olivier.cots@toulouse-inp.fr>"]
+name = "CoffeeLeafRust"
+uuid = "53cdbb76-b929-4c46-944d-8a83af6ae6ba"
+authors = ["Jean-Baptiste Caillau"]
 version = "0.1.0"
 
 [compat]
