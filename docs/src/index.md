@@ -146,11 +146,6 @@ treatment and without treatment. The treatment takes place in the first season o
 it does not come back in the three others, and the trees recover from one season to the next; without treatment the rust settles and
 the harvest collapses.*
 
-!!! note
-    The notebook prints no value, but its figure shows the same curves. Its code differs from its text on one point: the
-    spores destroyed in a season are counted again in the cost of the following ones. The cost used here is that of
-    the text. The difference is small, since the treatment costs about ``64`` for a profit of ``1.3 \times 10^6``.
-
 ## Structure of the treatment
 
 In the first season the spores are first destroyed at the largest rate. Then the number of spores reaches zero, and the constraint
